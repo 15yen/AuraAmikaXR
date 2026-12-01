@@ -1,0 +1,41 @@
+.gradle/
+.idea/
+.kotlin/
+build/
+local.properties
+*.iml
+
+# Local builds, signing material and connection settings
+*.apk
+*.aab
+*.jks
+*.keystore
+*.p12
+*.key
+*.pem
+*.crt
+*.cer
+.env
+.env.*
+
+# Device captures and diagnostics
+aura_phase1_logcat*.txt
+aura_phase1_diagnostics/
+aura_phase1_*.txt
+Screenshot_*.png
+screen-*.mp4
+
+# Renderer and model bundles are supplied by the user's server
+live2dcubismcore*.js
+avatar_models/
+*.moc3
+*.model3.json
+*.motion3.json
+*.exp3.json
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*~
